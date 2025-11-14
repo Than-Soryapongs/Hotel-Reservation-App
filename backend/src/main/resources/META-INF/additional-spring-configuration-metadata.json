@@ -1,0 +1,272 @@
+{"properties": [
+  {
+    "name": "cors.allowed-origins",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.allowed-origins'"
+  },
+  {
+    "name": "cors.allowed-methods",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.allowed-methods'"
+  },
+  {
+    "name": "cors.exposed-headers",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.exposed-headers'"
+  },
+  {
+    "name": "cors.allowed-headers",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.allowed-headers'"
+  },
+  {
+    "name": "cors.allow-credentials",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.allow-credentials'"
+  },
+  {
+    "name": "cors.max-age",
+    "type": "java.lang.String",
+    "description": "A description for 'cors.max-age'"
+  },
+  {
+    "name": "springdoc.swagger-ui.enabled",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.enabled'"
+  },
+  {
+    "name": "springdoc.swagger-ui.path",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.path'"
+  },
+  {
+    "name": "springdoc.swagger-ui.path",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.path'"
+  },
+  {
+    "name": "springdoc.swagger-ui.config-url",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.config-url'"
+  },
+  {
+    "name": "springdoc.swagger-ui.url",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.url'"
+  },
+  {
+    "name": "springdoc.swagger-ui.groups-order",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.groups-order'"
+  },
+  {
+    "name": "springdoc.swagger-ui.operations-sorter",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.operations-sorter'"
+  },
+  {
+    "name": "springdoc.swagger-ui.tags-sorter",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.tags-sorter'"
+  },
+  {
+    "name": "springdoc.swagger-ui.try-it-out-enabled",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.try-it-out-enabled'"
+  },
+  {
+    "name": "springdoc.swagger-ui.filter",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.filter'"
+  },
+  {
+    "name": "jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.secret'"
+  },
+  {
+    "name": "jwt.expiration",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.expiration'"
+  },
+  {
+    "name": "jwt.refresh-expiration",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.refresh-expiration'"
+  },
+  {
+    "name": "app.production",
+    "type": "java.lang.String",
+    "description": "A description for 'app.production'"
+  },
+  {
+    "name": "springdoc.swagger-ui.display-request-duration",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.display-request-duration'"
+  },
+  {
+    "name": "springdoc.swagger-ui.display-operation-id",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.swagger-ui.display-operation-id'"
+  },
+  {
+    "name": "springdoc.api-docs.enabled",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.api-docs.enabled'"
+  },
+  {
+    "name": "springdoc.api-docs.path",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.api-docs.path'"
+  },
+  {
+    "name": "springdoc.show-actuator",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.show-actuator'"
+  },
+  {
+    "name": "springdoc.group-configs[0].group",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.group-configs[0].group'"
+  },
+  {
+    "name": "springdoc.group-configs[0].paths-to-match",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.group-configs[0].paths-to-match'"
+  },
+  {
+    "name": "management.endpoints.web.exposure.include",
+    "type": "java.lang.String",
+    "description": "A description for 'management.endpoints.web.exposure.include'"
+  },
+  {
+    "name": "management.endpoint.health.show-details",
+    "type": "java.lang.String",
+    "description": "A description for 'management.endpoint.health.show-details'"
+  },
+  {
+    "name": "sendgrid.api-key",
+    "type": "java.lang.String",
+    "description": "A description for 'sendgrid.api-key'"
+  },
+  {
+    "name": "sendgrid.from-email",
+    "type": "java.lang.String",
+    "description": "A description for 'sendgrid.from-email'"
+  },
+  {
+    "name": "app.email.verification.token-expiry-hours",
+    "type": "java.lang.String",
+    "description": "A description for 'app.email.verification.token-expiry-hours'"
+  },
+  {
+    "name": "app.email.verification.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'app.email.verification.base-url'"
+  },
+  {
+    "name": "app.file.upload-dir",
+    "type": "java.lang.String",
+    "description": "A description for 'app.file.upload-dir'"
+  },
+  {
+    "name": "app.file.max-size",
+    "type": "java.lang.String",
+    "description": "A description for 'app.file.max-size'"
+  },
+  {
+    "name": "springdoc.group-configs[0].group",
+    "type": "java.lang.String",
+    "description": "A description for 'springdoc.group-configs[0].group'"
+  },
+  {
+    "name": "app.frontend.url",
+    "type": "java.lang.String",
+    "description": "A description for 'app.frontend.url'"
+  },
+  {
+    "name": "app.api.url",
+    "type": "java.lang.String",
+    "description": "A description for 'app.api.url'"
+  },
+  {
+    "name": "sendgrid.from-name",
+    "type": "java.lang.String",
+    "description": "A description for 'sendgrid.from-name'"
+  },
+  {
+    "name": "payway.merchant-id",
+    "type": "java.lang.String",
+    "description": "ABA PayWay merchant ID"
+  },
+  {
+    "name": "payway.public-key",
+    "type": "java.lang.String",
+    "description": "ABA PayWay public API key"
+  },
+  {
+    "name": "payway.base-url",
+    "type": "java.lang.String",
+    "description": "Base URL for ABA PayWay"
+  },
+  {
+    "name": "payway.purchase-path",
+    "type": "java.lang.String",
+    "description": "Path for purchase endpoint"
+  },
+  {
+    "name": "payway.check-path",
+    "type": "java.lang.String",
+    "description": "Path for check-transaction endpoint"
+  },
+  {
+    "name": "payway.rsa-public-key",
+    "type": "java.lang.String",
+    "description": "ABA PayWay RSA public key for encryption"
+  },
+  {
+    "name": "payway.rsa-private-key",
+    "type": "java.lang.String",
+    "description": "ABA PayWay RSA private key for decryption"
+  },
+  {
+    "name": "payway.api-url",
+    "type": "java.lang.String",
+    "description": "ABA PayWay API endpoint URL"
+  },
+  {
+    "name": "payway.return-url",
+    "type": "java.lang.String",
+    "description": "Return URL after payment completion"
+  },
+  {
+    "name": "payway.continue-success-url",
+    "type": "java.lang.String",
+    "description": "Success page URL for customer redirect"
+  },
+  {
+    "name": "payway.cancel-url",
+    "type": "java.lang.String",
+    "description": "Cancel URL when user closes payment dialog or cancels"
+  },
+  {
+    "name": "payway.payment-timeout-min",
+    "type": "java.lang.String",
+    "description": "Payment timeout in minutes"
+  },
+  {
+    "name": "app.email.mode",
+    "type": "java.lang.String",
+    "description": "Email sending mode: send (default), log, or disable"
+  }
+],
+"hints": [
+  {
+    "name": "app.email.mode",
+    "values": [
+      { "value": "send", "description": "Send emails via provider (default)" },
+      { "value": "log", "description": "Log email contents without sending (dev)" },
+      { "value": "disable", "description": "Disable email actions entirely" }
+    ]
+  }
+]}
